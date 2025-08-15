@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sulthanatasnimriza.ms3.MockPerformance">
+
+    <children>
+
+        <!-- Title -->
+        <Label layoutX="320.0" layoutY="10.0" text="Monitor Mock Test Performance" style="-fx-font-size: 18px;" />
+
+        <!-- Line Chart -->
+        <LineChart fx:id="lineChartScores" layoutX="20.0" layoutY="50.0" prefWidth="860.0" prefHeight="200.0">
+            <xAxis>
+                <CategoryAxis label="Test Date" />
+            </xAxis>
+            <yAxis>
+                <NumberAxis label="Score (%)" />
+            </yAxis>
+        </LineChart>
+
+        <!-- Bar Chart -->
+        <BarChart fx:id="barChartSubjects" layoutX="20.0" layoutY="270.0" prefWidth="420.0" prefHeight="200.0">
+            <xAxis>
+                <CategoryAxis label="Subject" />
+            </xAxis>
+            <yAxis>
+                <NumberAxis label="Score (%)" />
+            </yAxis>
+        </BarChart>
+
+        <!-- TableView -->
+        <TableView fx:id="tableMockTests" layoutX="460.0" layoutY="270.0" prefWidth="420.0" prefHeight="200.0">
+            <columns>
+                <TableColumn fx:id="colDate" text="Test Date" prefWidth="100"/>
+                <TableColumn fx:id="colSubject" text="Subject" prefWidth="120"/>
+                <TableColumn fx:id="colScore" text="Score (%)" prefWidth="100"/>
+                <TableColumn fx:id="colTimeTaken" text="Time Taken" prefWidth="100"/>
+            </columns>
+        </TableView>
+
+    </children>
+</AnchorPane>

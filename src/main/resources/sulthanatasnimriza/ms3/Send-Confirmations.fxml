@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sulthanatasnimriza.ms3.SendConfirmations">
+   <children>
+      <Label layoutX="63.0" layoutY="41.0" text="Send Payment Confirmation" />
+      <TableView layoutX="14.0" layoutY="85.0" prefHeight="152.0" prefWidth="551.0">
+         <columns>
+            <TableColumn prefWidth="87.20001220703125" text="Student ID" />
+            <TableColumn prefWidth="99.199951171875" text="Student Name" />
+            <TableColumn prefWidth="75.199951171875" text="Amount" />
+            <TableColumn prefWidth="85.60003662109375" text="Status" />
+         </columns>
+      </TableView>
+      <TextField layoutX="48.0" layoutY="271.0" promptText="Student ID" />
+      <Button layoutX="238.0" layoutY="271.0" mnemonicParsing="false" text="Send Email" />
+   </children>
+</AnchorPane>

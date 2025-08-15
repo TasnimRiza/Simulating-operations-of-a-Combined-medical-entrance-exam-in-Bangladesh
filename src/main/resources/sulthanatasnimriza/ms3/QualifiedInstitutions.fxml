@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sulthanatasnimriza.ms3.QualifiedInstitutions">
+   <children>
+      <Label layoutX="251.0" layoutY="14.0" text="Qualified Institutions" />
+      <Label layoutX="55.0" layoutY="58.0" text="Total Mark" />
+      <Label layoutX="306.0" layoutY="58.0" text="Exam Result" />
+      <TextField fx:id="totalMarkTF" editable="false" layoutX="134.0" layoutY="54.0" />
+      <TextField fx:id="examResultTF" editable="false" layoutX="385.0" layoutY="54.0" />
+      <TableView fx:id="institutionListTV" layoutX="17.0" layoutY="109.0" prefHeight="138.0" prefWidth="568.0">
+        <columns>
+          <TableColumn fx:id="institutionsTC" prefWidth="75.0" text="Institutions" />
+          <TableColumn fx:id="locationTC" prefWidth="75.0" text="Location" />
+            <TableColumn fx:id="eligibilityTC" prefWidth="75.0" text="Eligiblity" />
+            <TableColumn fx:id="typeTC" prefWidth="75.0" text="Type" />
+        </columns>
+      </TableView>
+      <Label layoutX="60.0" layoutY="270.0" text="Location" />
+      <Label layoutX="311.0" layoutY="270.0" text="Type" />
+      <TextField fx:id="locationTF" layoutX="139.0" layoutY="266.0" />
+      <ComboBox fx:id="typeCB" layoutX="361.0" layoutY="266.0" prefWidth="150.0" />
+      <Button fx:id="filterBTN" layoutX="535.0" layoutY="266.0" mnemonicParsing="false" onMouseClicked="#applyFilterOnTable" text="Filter" />
+   </children>
+</AnchorPane>

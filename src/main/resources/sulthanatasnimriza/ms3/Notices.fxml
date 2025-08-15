@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="sulthanatasnimriza.ms3.Notices">
+
+    <children>
+
+        <!-- Title -->
+        <Label layoutX="300.0" layoutY="10.0" text="Important Notices" style="-fx-font-size: 18px;" />
+
+        <!-- Table of Notices -->
+        <TableView fx:id="tableNotices" layoutX="25.0" layoutY="50.0" prefWidth="750.0" prefHeight="400.0">
+            <columns>
+                <TableColumn fx:id="colTitle" text="Title" prefWidth="400.0" />
+                <TableColumn fx:id="colDate" text="Date" prefWidth="150.0" />
+                <TableColumn fx:id="colAction" text="Action" prefWidth="150.0" />
+            </columns>
+        </TableView>
+
+        <!-- Footer Note -->
+        <Label layoutX="25.0" layoutY="460.0"
+               text="Note: All notices are also sent via email/SMS."
+               style="-fx-font-style: italic; -fx-text-fill: gray;" />
+
+    </children>
+</AnchorPane>

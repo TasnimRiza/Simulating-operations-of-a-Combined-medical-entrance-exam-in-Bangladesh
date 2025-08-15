@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+
+<BorderPane fx:id="bp" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="418.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sulthanatasnimriza.ms3.ParentGuardianUI">
+   <left>
+      <VBox prefHeight="400.0" prefWidth="169.0" style="-fx-background-color: #101E2D;" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onMouseClicked="#home" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Home" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onMouseClicked="#registrationStatusPG" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Registration Status" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="50.0" mnemonicParsing="false" onMouseClicked="#paymentConfirmationPG" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Payment Confirmation" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="90.0" mnemonicParsing="false" onMouseClicked="#adminCardPG" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Admit Card &amp; Seat Plan" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="130.0" mnemonicParsing="false" onMouseClicked="#resultRankPG" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Result &amp; Rank" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="170.0" mnemonicParsing="false" onMouseClicked="#mockTestPerformancePG" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Mock Test Performance" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="210.0" mnemonicParsing="false" onMouseClicked="#setRemindersPG" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Set Reminders" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="250.0" mnemonicParsing="false" onMouseClicked="#importantNoticesPG" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Important Notices" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="290.0" mnemonicParsing="false" onMouseClicked="#qualifiedInstitutionPG" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Qualified Institutions" textFill="WHITE" />
+            <Button layoutX="10.0" layoutY="330.0" mnemonicParsing="false" onMouseClicked="#logOut" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-width: 0px 0px 2px 0px;" text="Log out" textFill="WHITE" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane fx:id="ap" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>

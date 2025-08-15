@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sulthanatasnimriza.ms3.AdmitCard">
+   <children>
+      <Label layoutX="237.0" layoutY="25.0" text="Admit Card &amp; Seat Plan" />
+      <Label layoutX="48.0" layoutY="71.0" text="Admit Card Status" />
+      <TextField fx:id="admitCardStatusTF" editable="false" layoutX="175.0" layoutY="67.0" promptText="Ready" />
+      <Label layoutX="48.0" layoutY="112.0" text="Exam Centre" />
+      <TextField fx:id="ExamCentreTF" editable="false" layoutX="175.0" layoutY="108.0" promptText="Centre name" />
+      <Label layoutX="48.0" layoutY="151.0" text="Seat Number" />
+      <TextField fx:id="seatNumTF" editable="false" layoutX="175.0" layoutY="147.0" promptText="seart No." />
+      <Label layoutX="48.0" layoutY="191.0" text="Date &amp; Time" />
+      <TextField fx:id="dateTimeTF" editable="false" layoutX="175.0" layoutY="187.0" promptText="show Date and Time" />
+      <Button fx:id="exportCardBTN" layoutX="175.0" layoutY="247.0" mnemonicParsing="false" onMouseClicked="#saveCardAndShowMessage" text="Export Card" />
+      <TextArea fx:id="showCardDetailsTA" layoutX="355.0" layoutY="87.0" prefHeight="200.0" prefWidth="200.0" promptText="Show Card Details" />
+   </children>
+</AnchorPane>
